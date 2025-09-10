@@ -3,10 +3,10 @@ for (let i = 1; i <= 10; i++) {
     console.log(`Nilai ${i}: Tidak Lulus`);
   }
 }
-let nilai = 1;
-while (nilai <= 10) {
-  if (nilai >= 6) {
-    console.log(`Nilai ${nilai}: Lulus`);
+let n = 1;
+while (n <= 10) {
+  if (n >= 6) {
+    console.log(`Nilai ${n}: Lulus`);
   }
-  nilai++;
+  n++;
 }
