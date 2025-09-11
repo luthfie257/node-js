@@ -1,12 +1,16 @@
 for (let i = 1; i <= 10; i++) {
-  if (i < 6) {
-    console.log(`Nilai ${i}: Tidak Lulus`);
+  if (i < 6 ) {
+    console.log(`${i}: Mengecewakan`);
   }
-}
-let n = 1;
-while (n <= 10) {
-  if (n >= 6) {
-    console.log(`Nilai ${n}: Lulus`);
+  else {
+    console.log(`${i}: Baik`);
   }
-  n++;
+
 }
+// let b = 1;
+// while (b <= 10) {
+//   if (b >= 6) {
+//     console.log(`Nilai ${b}: Lulus`);
+//   }
+//   b++;
+// }
